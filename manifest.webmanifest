@@ -1,0 +1,14 @@
+{
+  "name": "ERA Launcher Mobile",
+  "short_name": "ERA Mobile",
+  "description": "Your Minecraft companion for profiles, Modrinth discovery and versions.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0912",
+  "theme_color": "#100d1d",
+  "icons": [
+    {"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
